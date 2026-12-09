@@ -1,9 +1,326 @@
 :root {
     --color-bg: #0D121C;
     --color-surface: #1C2333;
-    --color-footer: #D6F98A;
+    --color-footer: #1E293B;
+    --color-accent: #D6F98A;
     --color-text: #FFFFFF;
     --color-muted: #8A93A6;
     --color-on-accent: #0D121C;
     --color-error: #FF6B6B;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+p {
+    color: var(--color-muted);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-text);
+}
+
+h5 {
+    color: var(--color-accent);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    gap: 20px;
+}
+
+nav p {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0;
+    background: linear-gradient(to right, var(--color-accent), var(--color-text));
+    background-clip: text;
+    color: transparent;
+}
+
+nav a:hover {
+    color: var(--color-accent);
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 500px;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    color: var(--color-accent);
+    font-size: 55px;
+    max-width: 850px;
+    font-weight: 700;
+}
+
+.hero span {
+    color: var(--color-text);
+    display: block;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 20px 0;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+input {
+    background-color: var(--color-surface);
+    color: white;
+    border: 1px solid var(--color-muted);
+    border-radius: 999px;
+    padding: 15px;
+    width: 280px;
+    max-width: 100%;
+}
+
+input:focus {
+    outline: 1px solid var(--color-accent);
+}
+
+input:not(:placeholder-shown):invalid {
+    border-color: var(--color-error);
+}
+
+button {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border: none;
+    border-radius: 999px;
+    padding: 15px 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#about {
+    padding: 60px 0;
+}
+
+#about h2 {
+    font-size: 35px;
+}
+
+#about p {
+    max-width: 650px;
+}
+
+#about a {
+    color: var(--color-accent);
+}
+
+#about img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 24px;
+    display: block;
+    margin-top: 30px;
+}
+
+#services {
+    padding: 60px 0;
+    text-align: center;
+}
+
+#services h2 {
+    font-size: 35px;
+}
+
+.service {
+    background-color: var(--color-surface);
+    padding: 25px;
+    border-radius: 24px;
+    margin: 20px 0;
+}
+
+.service h3 {
+    color: var(--color-accent);
+}
+#faq {
+    padding: 60px 0;
+}
+
+#faq h2 {
+    font-size: 35px;
+}
+
+details {
+    background-color: var(--color-surface);
+    border-radius: 24px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details p {
+    margin-top: 15px;
+}
+
+#faq h3 {
+    margin-top: 40px;
+    color: var(--color-accent);
+}
+
+#testimonials {
+    padding: 60px 0;
+    text-align: center;
+}
+
+#testimonials h2 {
+    font-size: 35px;
+}
+
+.testimonial {
+    background-color: var(--color-surface);
+    border-radius: 24px;
+    padding: 30px;
+    margin: 20px 0;
+}
+
+.testimonial h3 {
+    color: var(--color-accent);
+}
+
+.testimonial-list {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+}
+
+.testimonial-list .testimonial {
+    min-width: 300px;
+    flex: 1;
+    scroll-snap-align: start;
+}
+
+.indicators {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.indicators a {
+    background-color: var(--color-accent);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+footer {
+    background-color: var(--color-footer);
+    padding: 30px;
+    text-align: center;
+}
+
+footer a {
+    display: inline-block;
+    margin: 10px;
+}
+
+footer a:hover {
+    color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    #about {
+        text-align: center;
+    }
+
+    #about img {
+        margin: 30px auto;
+    }
+
+    .testimonial-list .testimonial {
+        min-width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero {
+        padding: 40px 15px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    #about h2,
+    #services h2,
+    #faq h2,
+    #testimonials h2 {
+        font-size: 25px;
+    }
+
+    footer a {
+        display: block;
+    }
 }

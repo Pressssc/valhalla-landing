@@ -6,65 +6,96 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="css/styles.css" rel="stylesheet">
     <title>Valhalla Landing</title>
 </head>
 <body>
-    
-    <nav>
-    <p>valhalla</p>
-    <a href="#home">Inicio</a>
-    <a href="#about">Nosotros</a>
-    <a href="#services">Servicios</a>
-    <a href="#faq">Preguntas</a>
-    <a href="#testimonials">Testimonios</a> 
+
+    <nav class="d-flex justify-content-between align-items-center flex-wrap p-4">
+        <p class="me auto">valhalla</p>
+        <a href="#home">Inicio</a>
+        <a href="#about">Nosotros</a>
+        <a href="#services">Servicios</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#testimonials">Testimonios</a>
     </nav>
 
     <header id="home" class="hero d-flex flex-column align-items-center justify-content-center text-center">
-        <h1>Soluciones inteligentes para hacer crecer<span>tu negocio en linea</span></h1>
+        <h1>Soluciones inteligentes para hacer crecer <span>tu negocio en linea</span></h1>
 
         <p>Auditamos tu codigo, detectamos riesgos antes de que lleguen a produccion y te ayudamos a lanzar software confiable</p>
 
         <form action="#home">
-            <label for="correo">Correo</label>
-            <input id="correo" type="email" placeholder="tucorreo@ejemplo.com" required>
+            <label for="correosub">Correo</label>
+            <input id="correosub" type="email" placeholder="tucorreo@ejemplo.com" required>
             <button type="submit">Suscribirme</button>
         </form>
     </header>
 
     <section id="about" class="container">
-        <h5>Nosotros</h5>
-        <h2>El mejor lugar para auditar tu software</h2>
-        <p>ombinamos revisiones humanas y herramientas automáticas para encontrar errores,
-vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
-concretos para corregir</p>
+        <div class="row align-items-center">
 
-<a href="#services">Conoce mas</a>
+            <div class="col-12 col-md-6">
+                <h5>Nosotros</h5>
+                <h2>El mejor lugar para auditar tu software</h2>
+                <p>combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, co prioridades y pasos concretos para corregir</p>
+
+                <a href="#services">Conoce mas</a>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <img src="css/assets/programador.jpg" class="img-fluid" alt="Persona programando">
+            </div>
+
+        </div>
     </section>
 
-    <section id="services" class="container">
+    <section id="services" class="container my-5">
         <h5>Como funciona</h5>
-        <h2>Startups, agencias y areas de TI confian en nosotros para mantener su software sano mientras crecen</h2>
-        <details>
-                        <summary>Servicios</summary>
-                        <p>Publicación — Planea, revisa y publica cada versión con controles de calidad automáticos.
-                           Analítica — Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender."
-                           Acompañamiento — Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
-                    </details> 
+        <h2>Acompañamos a equipos en toda latinoamerica</h2>
+        <p>Startups, agencias y areas de TI confian en nosotros para mantener su software sano mientras crecen</p>
+
+        <div class="row g-3">
+
+            <div class="col-12 col-md-4">
+                <div class="service h-100">
+                    <h3>Publicacion</h3>
+                    <p>Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="service h-100">
+                    <h3>Analitica</h3>
+                    <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="service h-100">
+                    <h3>Acompañamiento</h3>
+                    <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+                </div>
+            </div>
+
+        </div>
     </section>
 
     <section id="faq" class="container">
         <h5>Preguntas frecuentes</h5>
         <h2>Resolvemos tus dudas</h2>
+
         <details>
             <summary>¿Como me registro en el servicio?</summary>
             <p>Dependiendo del tamaño de tu proyecto, puede tomar entre 1 y 3 semanas. Te damos un estimado antes de iniciar.</p>
         </details>
+
         <details>
             <summary>¿Que debo preparar antes de empezar?</summary>
             <p>Acceso a la lectura de tu repositorio y una breve descripcion de tu producto.</p>
         </details>
+
         <details>
             <summary>¿Mi empresa necesita un equipo tecnico propio</summary>
             <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades</p>
@@ -72,18 +103,44 @@ concretos para corregir</p>
 
         <h3>¿Como podemos ayudarte?</h3>
         <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas</p>
+
         <form action="#faq">
-            <label for="correo">Correo</label>
-            <input id="correo" type="email" placeholder="tucorreo@ejemplo.com" required>
+            <label for="correosub2">Correo</label>
+            <input id="correosub2" type="email" placeholder="tucorreo@ejemplo.com" required>
             <button type="submit">Suscribirme</button>
         </form>
     </section>
 
-    <section id="testimonials" class="container">
+    <section id="testimonials" class="container my-5">
         <h2>Lo que dicen nuestros clientes</h2>
-        <p>• Amelia Ortiz, Gerente general — "Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo."
-           • Jacobo Restrepo, CTO — "Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre."
-           • Mariana Quintero, Líder de producto — "Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno."</p>
+
+        <div class="testimonial-list">
+
+            <article id="testimonial-1" class="testimonial">
+                <h3>Amelia Ortiz</h3>
+                <p>Gerente general</p>
+                <p>Encontraron en una semana problemas que llevabamos meses sin ver. El reporte fue clarisimo.</p>
+            </article>
+
+            <article id="testimonial-2" class="testimonial">
+                <h3>Jacobo Restrepo</h3>
+                <p>CTO</p>
+                <p>Su revision nos ayudo a lanzar la nueva version sin incidentes. Ahora auditamos cada trimestre.</p>
+            </article>
+
+            <article id="testimonial-3" class="testimonial">
+                <h3>Mariana Quintero</h3>
+                <p>Lider de producto</p>
+                <p>Por fin un reporte tecnico que todo el equipo entiende. Las prioridades quedaron claras desde el dia uno.</p>
+            </article>
+
+        </div>
+
+        <div class="indicators">
+            <a href="#testimonial-1" aria-label="Testimonio 1"></a>
+            <a href="#testimonial-2" aria-label="Testimonio 2"></a>
+            <a href="#testimonial-3" aria-label="Testimonio 3"></a>
+        </div>
     </section>
 
     <footer>
@@ -98,3 +155,5 @@ concretos para corregir</p>
 
 </body>
 </html>
+
+/* david tengo hambre */
