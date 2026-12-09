@@ -42,7 +42,6 @@ h5 {
 
 nav {
     display: flex;
-    justify-content: space-between;
     align-items: center;
     padding: 20px 5%;
     gap: 20px;
@@ -171,6 +170,20 @@ button:hover {
 .service h3 {
     color: var(--color-accent);
 }
+
+.service img {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.service .icon {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
 #faq {
     padding: 60px 0;
 }
@@ -231,6 +244,20 @@ details p {
     min-width: 300px;
     flex: 1;
     scroll-snap-align: start;
+}
+
+#testimonial-1 {
+    background-color: var(--color-accent);
+}
+
+#testimonial-1 h3,
+#testimonial-1 p {
+    color: var(--color-on-accent);
+}
+
+#testimonial-2,
+#testimonial-3 {
+    background-color: var(--color-surface);
 }
 
 .indicators {
